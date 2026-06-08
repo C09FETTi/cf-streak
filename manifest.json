@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "Codeforces Streak",
+  "version": "1.0.0",
+  "description": "Track your Codeforces solving streak directly from the navbar.",
+  "icons": {
+    "48": "icon-48.png",
+    "96": "icon-96.png",
+    "128": "icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://codeforces.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
